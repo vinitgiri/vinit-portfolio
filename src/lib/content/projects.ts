@@ -10,7 +10,7 @@ const projectsSection = {
       id: getId(),
       name: "Vinit Portfolio",
       url: "https://vinitgiri.vercel.app/",
-      repo: "https://github.com/Vinitgiri37/vinit-portfolio",
+      repo: "https://github.com/Vinitgiri/vinit-portfolio",
       img: "/portfolio-pic.png",
       year: 2025,
       tags: ["Next.js", "TypeScript", "Tailwind CSS"],
