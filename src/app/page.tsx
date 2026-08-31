@@ -4,7 +4,7 @@ import {
   Experience,
   Hero,
   Layout,
-  
+  Projects,
   Skills,
 } from '@/containers';
 
@@ -24,7 +24,7 @@ const Home: NextPage = () => {
         <About />
         <Skills />
         <Experience />
-        
+        <Projects />
         <Contact />
       </Layout>
     </>
@@ -32,3 +32,4 @@ const Home: NextPage = () => {
 };
 
 export default Home;
+

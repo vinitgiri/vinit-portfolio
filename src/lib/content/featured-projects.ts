@@ -6,6 +6,36 @@ const featuredProjectsSection: FeaturedProjectsSectionType = {
   projects: [
     {
       id: getId(),
+      name: 'Campus Connect',
+      description:
+        'A student-focused platform designed to help students connect, communicate, share resources, and collaborate through a modern campus community experience.',
+      tasks:
+        'Built a full-stack campus community platform with real-time communication features, resource sharing capabilities, and collaborative tools using Next.js, TypeScript, Firebase, and Firestore.',
+      url: 'https://github.com/vinitgiri/campus-connect',
+      repo: 'https://github.com/vinitgiri/campus-connect',
+      img: '/portfolio-pic.png',
+      tags: ['Next.js', 'TypeScript', 'Firebase', 'Firestore', 'Tailwind CSS'],
+    },
+    {
+      id: getId(),
+      name: 'Adaptive & Privacy-Preserving Aadhaar Authentication',
+      description:
+        'A privacy-focused authentication framework that uses adaptive authentication policies and biometric reliability analysis to improve secure digital identity verification.',
+      tasks:
+        'Developed an adaptive authentication system leveraging machine learning for biometric reliability analysis, implemented privacy-preserving protocols, and conducted extensive data analysis for cybersecurity research.',
+      url: 'https://github.com/vinitgiri/adaptive-aadhaar-authentication',
+      repo: 'https://github.com/vinitgiri/adaptive-aadhaar-authentication',
+      img: '/portfolio-pic.png',
+      tags: [
+        'Python',
+        'Machine Learning',
+        'Data Analysis',
+        'Cybersecurity',
+        'Privacy',
+      ],
+    },
+    {
+      id: getId(),
       name: 'GetLifeGuard',
       description: 'An E-Commerce platform for Self-Defense Keychain.',
       tasks:
