@@ -1,4 +1,4 @@
-'use client';
+export 'use client';
 
 import projectsSection from '@/lib/content/projects';
 import { PROJECTS_INITIALLY } from '@/lib/utils/config';
@@ -20,7 +20,7 @@ const Projects = () => {
   const visibleProjects = showMore ? projects : topProjects;
 
   return (
-    <Wrapper animate={false} {...getSectionAnimation}>
+    <Wrapper id="projects" animate={false} {...getSectionAnimation}>
       <motion.h2 className="heading-secondary text-center !mb-12">
         {title}
       </motion.h2>
