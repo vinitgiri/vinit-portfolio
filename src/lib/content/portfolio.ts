@@ -12,6 +12,7 @@ export const socialLinks: StringKeyValueType = {
   twitter: 'https://x.com/vinitgiri37',
   github: 'https://github.com/Vinitgiri',
   linkedin: 'https://www.linkedin.com/in/vinitgiri2007/',
+  leetcode: 'https://leetcode.com/vinitgiri/',
 };
 
 export const author = {
@@ -24,7 +25,7 @@ export const seoData = {
   description:
     'Vinit giri is a front-end developer who specializes in building (and occasionally designing) exceptional visual interfaces.',
   author: author.name,
- 
+
   keywords: [
     'Vinit',
     'Vinit giri',
