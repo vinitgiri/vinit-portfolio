@@ -1,4 +1,4 @@
-export 'use client';
+ 'use client';
 
 import projectsSection from '@/lib/content/projects';
 import { PROJECTS_INITIALLY } from '@/lib/utils/config';
