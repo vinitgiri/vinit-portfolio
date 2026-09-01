@@ -1,10 +1,11 @@
- 'use client';
+'use client';
 
 import projectsSection from '@/lib/content/projects';
 import { PROJECTS_INITIALLY } from '@/lib/utils/config';
 import { sortByYear } from '@/lib/utils/helper';
 
 import { Button, ProjectCard, Wrapper } from '@/components';
+
 import { getSectionAnimation, projectVariants } from '@/styles/animations';
 
 import { motion } from 'framer-motion';
