@@ -1,5 +1,6 @@
-import { SocialLinkType } from '@/lib/types';
+'use client';
 
+import { SocialLinkType } from '@/lib/types';
 import SocialLink from './SocialLink';
 import { Icon } from '@iconify/react';
 

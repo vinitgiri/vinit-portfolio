@@ -23,5 +23,9 @@ export const socialSection: SocialSectionType = {
       icon: 'lucide:facebook',
       url: socialLinks.facebook,
     },
+    {
+      icon: 'simple-icons:leetcode',
+      url: socialLinks.leetcode,
+    },
   ],
 };
