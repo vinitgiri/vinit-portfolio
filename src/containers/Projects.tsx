@@ -12,7 +12,7 @@ import { useState } from 'react';
 
 const Projects = () => {
   const projects = projectsSection?.projects ?? [];
-  const title = projectsSection?.title ?? "Projects";
+  const title = projectsSection?.title ?? 'Projects';
 
   const [showMore, setShowMore] = useState(false);
 
