@@ -527,7 +527,7 @@ I'm always open to:
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<a href="https://x.com/vinitgiri">
+<a href="https://x.com/vinitgiri37">
 <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"/>
 </a>
 
@@ -544,15 +544,15 @@ I'm always open to:
 <div align="center">
 
 <a href="https://github.com/Vinitgiri">
-<img src="https://img.shields.io/github/stars/Vinitgiri37/vinit-portfolio?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/github/stars/Vinitgiri/vinit-portfolio?style=for-the-badge&logo=github"/>
 </a>
 
-<a href="https://github.com/Vinitgiri/vinit-portfolio/forks">
+<a href="https://github.com/vinitgiri/vinit-portfolio/forks">
 <img src="https://img.shields.io/github/forks/Vinitgiri37/vinit-portfolio?style=for-the-badge&logo=github"/>
 </a>
 
 <a href="https://github.com/Vinitgiri/vinit-portfolio/issues">
-<img src="https://img.shields.io/github/issues/Vinitgiri37/vinit-portfolio?style=for-the-badge"/>
+<img src="https://img.shields.io/github/issues/Vinitgiri/vinit-portfolio?style=for-the-badge"/>
 </a>
 
 </div>
