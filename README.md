@@ -14,7 +14,7 @@
   <img src="https://img.shields.io/badge/🌐_Live_Demo-Visit_Portfolio-black?style=for-the-badge" alt="Live Demo"/>
 </a>
 &nbsp;
-<a href="https://github.com/Vinitgiri37/vinit-portfolio">
+<a href="https://github.com/Vinitgiri/vinit-portfolio">
   <img src="https://img.shields.io/badge/💻_GitHub-Repository-181717?style=for-the-badge&logo=github" alt="GitHub"/>
 </a>
 
@@ -278,7 +278,7 @@ git --version
 ## 📥 Clone the Repository
 
 ```bash
-git clone https://github.com/Vinitgiri37/vinit-portfolio.git
+git clone https://github.com/Vinitgiri/vinit-portfolio.git
 ```
 
 Navigate to the project:
@@ -468,7 +468,7 @@ Or fork it directly from GitHub.
 ### 2. Clone your fork
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/vinit-portfolio.git
+git clone https://github.com/vinitgiri/vinit-portfolio.git
 ```
 
 ### 3. Create a new branch
@@ -519,7 +519,7 @@ I'm always open to:
 <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 
-<a href="https://github.com/Vinitgiri37">
+<a href="https://github.com/Vinitgiri">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
@@ -527,7 +527,7 @@ I'm always open to:
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<a href="https://x.com/vinitgiri37">
+<a href="https://x.com/vinitgiri">
 <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"/>
 </a>
 
@@ -543,15 +543,15 @@ I'm always open to:
 
 <div align="center">
 
-<a href="https://github.com/Vinitgiri37">
+<a href="https://github.com/Vinitgiri">
 <img src="https://img.shields.io/github/stars/Vinitgiri37/vinit-portfolio?style=for-the-badge&logo=github"/>
 </a>
 
-<a href="https://github.com/Vinitgiri37/vinit-portfolio/forks">
+<a href="https://github.com/Vinitgiri/vinit-portfolio/forks">
 <img src="https://img.shields.io/github/forks/Vinitgiri37/vinit-portfolio?style=for-the-badge&logo=github"/>
 </a>
 
-<a href="https://github.com/Vinitgiri37/vinit-portfolio/issues">
+<a href="https://github.com/Vinitgiri/vinit-portfolio/issues">
 <img src="https://img.shields.io/github/issues/Vinitgiri37/vinit-portfolio?style=for-the-badge"/>
 </a>
 
