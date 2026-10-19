@@ -11,7 +11,7 @@ export const socialLinks: StringKeyValueType = {
   instagram: 'https://www.instagram.com/vinitgiriii',
   twitter: 'https://x.com/vinitgiri37',
   github: 'https://github.com/Vinitgiri',
-  linkedin: 'https://www.linkedin.com/in/vinitgiri2007/',
+  linkedin: 'https://www.linkedin.com/in/vinitgiri/',
   leetcode: 'https://leetcode.com/vinitgiri/',
 };
 
